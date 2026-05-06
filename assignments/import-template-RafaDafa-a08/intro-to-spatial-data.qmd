@@ -85,12 +85,6 @@ head(pop_4326_sf)
 ```
 
 ```{r}
-pop_joined_sf <- st_join(pop_4326_sf, 
-                         ak_rgns_3338_sf, 
-                         join = st_within)
-```
-
-```{r}
 pop_3338_sf <- st_transform(pop_4326_sf, 
                             crs = 3338)
 ```
@@ -177,7 +171,6 @@ ggplot() +
 ```{r}
 pop_3857_sf <- st_transform(pop_3338_sf, 
                          crs = 3857)
-install.packages("prettymapr")
 ```
 
 ```{r}
