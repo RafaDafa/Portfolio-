@@ -1,0 +1,18 @@
+---
+title: "decision_log"
+editor: visual
+author: Rafael
+Date: 5/6/26
+---
+
+\# Decision 1: Choosing Alaska Albers Projection\
+\
+I chose the Alaska Albers projection for the spatial join because it is designed specifically for Alaska and preserves area more accurately than a geographic coordinate system like WGS84. Since the analysis involved matching station points to county or borough polygons, using an appropriate projected coordinate system helped improve spatial accuracy.\
+\
+\# Decision 2: Using \`st_within\` Instead of \`st_intersects\`\
+\
+I decided to use \`st_within\` for the spatial join because I wanted to identify points that were completely inside a county polygon. Using \`st_intersects\` could also include points that only touched polygon boundaries, which may create ambiguous matches. \`st_within\` gave cleaner and more precise results for assigning stations to counties.\
+\
+\# Decision 3: Using a ggspatial Basemap\
+\
+I included the \`ggspatial\` basemap because it made the map easier to interpret visually. The basemap added geographic context such as coastlines and terrain, which helped show where the stations were located in Alaska. However, the analysis itself did not depend on the basemap since the spatial calculations were done using the geometry data.
