@@ -103,4 +103,4 @@ In this mini-analysis, we:
 -   Computed a mean nitrogen:phosphate ratio
 -   Created a basic plot relating total nitrogen to phosphate
 
-This is the core idea of **literate analysis**: combine narrative and code in one document so the workflow is easier to understand and reproduce.
+This is the core idea of **literate analysis**: combine narrative and code in one document so the workflow is easier to understand and reproduce. Looks great 

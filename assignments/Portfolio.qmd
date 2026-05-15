@@ -1,0 +1,37 @@
+---
+title: "Portfolio"
+editor: visual
+author: Rafael Fernandez
+---
+
+## Hello! Welcome to my portfolio for Biol 806!
+
+Here are some of the assingments I worked on during this semester.
+
+1\) Introduction to Literate Analysis Using Quarto
+
+2\) Tidy Data
+
+3\) Cleaning and Wrangling data
+
+4\) Data Visualization
+
+1)Introduction to Literate Analysis Using Quarto
+
+This assingment helped me understand th workings of both R, how to analyze data in R and begin to visualize it while also being able to save my qmd file and upload it to github for my professors to see.
+
+[Literate Analysis](a01_quarto_literate_analysis.html)
+
+2)Tidy Data
+
+These assingments helped me make my data a lot cleaner. There were various code chunks we used to tidy up data when there is far too much to look at.
+
+3)Cleaning and Wrangling Data
+
+Cleaning and wrangling data was similar to tidy data but with more advances protocols.
+
+4)Data Visualization
+
+[Intro to Spatial Data](intro-to-spatial-data.html)
+
+In this assingment I learned about spatial data and I was able to make some really cool visually appealing tables and maps directly from R. I enjoyed seeing the rendered version as an html.
