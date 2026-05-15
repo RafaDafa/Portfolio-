@@ -8,5 +8,6 @@ listing:
 
 Welcome!  
 This is my portfolio for learning **R, data analysis, GitHub, and Quarto**.
+Hello! 
 
 ## Assignments
